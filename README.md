@@ -71,7 +71,7 @@
 ### 📝 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Ombryal/Dantotsu/pull/2) in [Ombryal/Dantotsu](https://github.com/Ombryal/Dantotsu)
+1. 🎉 Merged PR [#1](https://github.com/Ombryal/image-grabber/pull/1) in [Ombryal/image-grabber](https://github.com/Ombryal/image-grabber)
 <!--END_SECTION:activity-->
 
 ---
